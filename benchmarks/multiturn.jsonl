@@ -1,0 +1,6 @@
+{"turn": 1, "prompt": "Formulate a bearing-only EKF-SLAM system for a translating robot with two unknown landmarks."}
+{"turn": 2, "prompt": "Why is velocity not included in the state?"}
+{"turn": 3, "prompt": "Why are the third and fourth entries of the Jacobian zero?"}
+{"turn": 4, "prompt": "Does that mean landmark 1 can never be updated?"}
+{"turn": 5, "prompt": "How does the formulation change if the robot rotates?"}
+{"turn": 6, "prompt": "Show the new measurement Jacobian."}

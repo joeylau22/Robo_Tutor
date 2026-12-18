@@ -1,0 +1,40 @@
+# Local configuration for RoboTutor.
+# The model name is the GGUF actually installed on this machine.
+# Override with ROBOTUTOR_MODEL. Do not download a second GPT-OSS copy.
+
+[ollama]
+base_url = "http://127.0.0.1:11434"
+model = "hf.co/unsloth/gpt-oss-20b-GGUF:UD-Q6_K_XL"
+embedding_model = "nomic-embed-text"
+timeout_seconds = 300
+keep_alive = "10m"
+
+[generation]
+reasoning_effort = "low"
+context_length = 8192
+max_output_tokens = 2048
+
+[retrieval]
+enabled = true
+mode = "keyword"
+top_k = 4
+chunk_size_chars = 1200
+chunk_overlap_chars = 160
+semantic_weight = 0.65
+keyword_weight = 0.35
+
+[documents]
+data_directory = "data"
+storage_directory = "storage"
+enable_ocr = true
+ocr_language = "eng"
+
+[tools]
+enabled = true
+max_calls_per_turn = 3
+confirm_complex_formulations = true
+
+[server]
+host = "127.0.0.1"
+port = 8501
+profile = "normal"
